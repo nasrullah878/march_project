@@ -1,0 +1,15 @@
+..Developer writes code
+       ↓
+Push to GitHub
+       ↓
+GitHub Actions CI
+       ↓
+Build Docker Image
+       ↓
+Push image to registry
+       ↓
+Kubernetes pulls image
+       ↓
+Deploy containers
+       ↓
+Monitoring (Prometheus/Grafana)
